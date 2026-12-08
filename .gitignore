@@ -19,3 +19,5 @@ desktop.ini
 !.vscode/settings.json
 !.vscode/tasks.json
 !.vscode/c_cpp_properties.json
+
+metadata_cache.tsv
