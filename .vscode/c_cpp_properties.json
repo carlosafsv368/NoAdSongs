@@ -1,0 +1,24 @@
+{
+  "configurations": [
+    {
+      "name": "Win32",
+      "includePath": [
+        "${workspaceFolder}",
+        "${workspaceFolder}/controller",
+        "${workspaceFolder}/model",
+        "${workspaceFolder}/view",
+        "C:/msys64/ucrt64/include",
+        "C:/msys64/ucrt64/include/qt6",
+        "C:/msys64/ucrt64/include/qt6/QtCore",
+        "C:/msys64/ucrt64/include/qt6/QtGui",
+        "C:/msys64/ucrt64/include/qt6/QtWidgets",
+        "C:/msys64/ucrt64/include/qt6/QtMultimedia"
+      ],
+      "compilerPath": "C:/msys64/ucrt64/bin/g++.exe",
+      "cStandard": "c17",
+      "cppStandard": "gnu++20",
+      "intelliSenseMode": "windows-gcc-x64"
+    }
+  ],
+  "version": 4
+}

@@ -1,0 +1,58 @@
+{
+    "tasks": [
+        {
+            "type": "shell",
+            "label": "Build Qt Project (g++)",
+            "command": "C:/msys64/ucrt64/bin/moc.exe",
+            "args": [
+                "-IC:/msys64/ucrt64/include/qt6",
+                "-IC:/msys64/ucrt64/include/qt6/QtCore",
+                "-IC:/msys64/ucrt64/include/qt6/QtGui",
+                "-IC:/msys64/ucrt64/include/qt6/QtWidgets",
+                "-IC:/msys64/ucrt64/include/qt6/QtMultimedia",
+                "${workspaceFolder}/HomePage.hpp",
+                "-o",
+                "${workspaceFolder}/moc_HomePage.cpp"
+            ],
+            "problemMatcher": [],
+            "group": "build",
+            "dependsOrder": "sequence",
+            "dependsOn": []
+        },
+        {
+            "type": "cppbuild",
+            "label": "C/C++: g++.exe build active file",
+            "command": "C:/msys64/ucrt64/bin/g++.exe",
+            "args": [
+                "-fdiagnostics-color=always",
+                "-g",
+                "-std=c++17",
+                "${workspaceFolder}/*.cpp",
+                "-IC:/msys64/ucrt64/include",
+                "-IC:/msys64/ucrt64/include/qt6",
+                "-IC:/msys64/ucrt64/include/qt6/QtCore",
+                "-IC:/msys64/ucrt64/include/qt6/QtGui",
+                "-IC:/msys64/ucrt64/include/qt6/QtWidgets",
+                "-IC:/msys64/ucrt64/include/qt6/QtMultimedia",
+                "-o",
+                "${workspaceFolder}/app.exe",
+                "-lQt6Widgets",
+                "-lQt6Gui",
+                "-lQt6Core",
+                "-lQt6Multimedia"
+            ],
+            "options": {
+                "cwd": "${workspaceFolder}"
+            },
+            "problemMatcher": [
+                "$gcc"
+            ],
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            },
+            "detail": "Build Qt6 project with g++ and moc."
+        }
+    ],
+    "version": "2.0.0"
+}
