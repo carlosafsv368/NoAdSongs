@@ -6,6 +6,11 @@ A lightweight C++20 desktop music player built with **Qt6** and **FFmpeg**, desi
 
 Built out of frustration with ads and a desire for full control over local music playback—including a shuffle system that actually feels random rather than repeating or skewing tracks—with plans to expand to mobile in the future.
 
+## Quick Start (Windows)
+
+1. Download or clone the repository and open the `NoAdSongs_dist` folder.
+2. Run `NoAdSongs.exe` directly—no compiler or build setup required.
+
 ## Features
 
 - **Ad-Free Local Playback:** Plays your own local audio files with zero ads or interruptions.
@@ -29,9 +34,10 @@ Built out of frustration with ads and a desire for full control over local music
 - `controller/` — Playback control, library loading, and application coordination
 - `model/` — Song representation, metadata caching/extraction, cover extraction, playlists, state persistence, and listening stats
 - `icon/` — Application icons (`icon.ico`, `icon.png`)
+- `NoAdSongs_dist/` — Ready-to-run Windows distribution folder with `NoAdSongs.exe` and required runtime files
 - `build.ps1` — Automated build and packaging script for Windows
 
-## Building on Windows (MSYS2 UCRT64)
+## Building from Source on Windows (MSYS2 UCRT64)
 
 1. Ensure MSYS2 `UCRT64` is installed at `C:\msys64\ucrt64` with Qt6 and FFmpeg packages installed.
 2. Open PowerShell in the project root and run:
